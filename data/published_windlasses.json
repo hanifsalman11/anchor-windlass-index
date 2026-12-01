@@ -900,5 +900,38 @@
     "pull_lbs": 1750,
     "rode_ft": 210,
     "date": "2026-11-30"
+  },
+  {
+    "windlass_name": "A Kayak",
+    "slug": "a-kayak-windlass-rode-calculator",
+    "title": "A Kayak Windlass Pull, Anchor Size & 7:1 Rode Scope Calculator (2026)",
+    "description": "Calculate exact 12V windlass capacity (1,000 lb max pull / 330 lb WLL), HHP anchor weight (33 lbs), 7:1 rode scope (203 ft), and 5/16\" G43 Chain + 9/16\" Rode sizing for A Kayak.",
+    "loa_ft": 32,
+    "anch_lbs": 33,
+    "pull_lbs": 1000,
+    "rode_ft": 203,
+    "date": "2026-12-01"
+  },
+  {
+    "windlass_name": "20 Foot Boat",
+    "slug": "20-foot-boat-windlass-rode-calculator",
+    "title": "20 Foot Boat Windlass Pull, Anchor Size & 7:1 Rode Scope Calculator (2026)",
+    "description": "Calculate exact 12V windlass capacity (700 lb max pull / 230 lb WLL), HHP anchor weight (22 lbs), 7:1 rode scope (203 ft), and 1/4\" G43 Chain + 1/2\" Rode sizing for 20 Foot Boat.",
+    "loa_ft": 20,
+    "anch_lbs": 22,
+    "pull_lbs": 700,
+    "rode_ft": 203,
+    "date": "2026-12-01"
+  },
+  {
+    "windlass_name": "Lewmar Pro Fish 1000 Parts Diagram",
+    "slug": "lewmar-pro-fish-1000-parts-diagram-windlass-rode-calculator",
+    "title": "Lewmar Pro Fish 1000 Parts Diagram Windlass Pull, Anchor Size & 7:1 Rode Scope Calculator (2026)",
+    "description": "Calculate exact 12V windlass capacity (1,000 lb max pull / 330 lb WLL), HHP anchor weight (33 lbs), 7:1 rode scope (203 ft), and 5/16\" G43 Chain + 9/16\" Rode sizing for Lewmar Pro Fish 1000 Parts Diagram.",
+    "loa_ft": 32,
+    "anch_lbs": 33,
+    "pull_lbs": 1000,
+    "rode_ft": 203,
+    "date": "2026-12-01"
   }
 ]

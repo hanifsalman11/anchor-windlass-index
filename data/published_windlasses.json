@@ -933,5 +933,16 @@
     "pull_lbs": 1000,
     "rode_ft": 203,
     "date": "2026-12-01"
+  },
+  {
+    "windlass_name": "45-Ft Offshore Motor Yacht Anchoring in 25-Ft Bay & Reef Depth",
+    "slug": "45-ft-offshore-motor-yacht-anchoring-in-25-ft-bay-reef-depth-windlass-rode-calculator",
+    "title": "45-Ft Offshore Motor Yacht Anchoring in 25-Ft Bay & Reef Depth Windlass Pull, Anchor Size & 7:1 Rode Scope Calculator (2026)",
+    "description": "Calculate exact 12V windlass capacity (1,750 lb max pull / 580 lb WLL), HHP anchor weight (55 lbs), 7:1 rode scope (210 ft), and 3/8\" G43 High-Test Chain sizing for 45-Ft Offshore Motor Yacht Anchoring in 25-Ft Bay & Reef Depth.",
+    "loa_ft": 45,
+    "anch_lbs": 55,
+    "pull_lbs": 1750,
+    "rode_ft": 210,
+    "date": "2026-12-02"
   }
 ]
